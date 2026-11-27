@@ -1,0 +1,131 @@
+view,condition,p1
+pixels_gray,neutra,0.8976377952755905
+pixels_gray,sorriso,0.9098039215686274
+pixels_gray,zangado,0.8352941176470589
+pixels_gray,grito,0.7254901960784313
+pixels_gray,luz esq.,0.6901960784313725
+pixels_gray,luz dir.,0.6980392156862745
+pixels_gray,luz ambos,0.6941176470588235
+pixels_gray,óculos,0.35294117647058826
+pixels_gray,óculos + luz esq.,0.26666666666666666
+pixels_gray,óculos + luz dir.,0.2627450980392157
+pixels_gray,cachecol,0.17254901960784313
+pixels_gray,cachecol + luz esq.,0.14901960784313725
+pixels_gray,cachecol + luz dir.,0.1568627450980392
+pixels_color,neutra,0.9094488188976378
+pixels_color,sorriso,0.9215686274509803
+pixels_color,zangado,0.8549019607843137
+pixels_color,grito,0.7529411764705882
+pixels_color,luz esq.,0.7294117647058823
+pixels_color,luz dir.,0.7411764705882353
+pixels_color,luz ambos,0.7333333333333333
+pixels_color,óculos,0.37254901960784315
+pixels_color,óculos + luz esq.,0.25882352941176473
+pixels_color,óculos + luz dir.,0.29411764705882354
+pixels_color,cachecol,0.17647058823529413
+pixels_color,cachecol + luz esq.,0.1607843137254902
+pixels_color,cachecol + luz dir.,0.16470588235294117
+pca_gray,neutra,0.8937007874015748
+pca_gray,sorriso,0.9137254901960784
+pca_gray,zangado,0.8313725490196079
+pca_gray,grito,0.7372549019607844
+pca_gray,luz esq.,0.6823529411764706
+pca_gray,luz dir.,0.6901960784313725
+pca_gray,luz ambos,0.6901960784313725
+pca_gray,óculos,0.35294117647058826
+pca_gray,óculos + luz esq.,0.26666666666666666
+pca_gray,óculos + luz dir.,0.27058823529411763
+pca_gray,cachecol,0.1568627450980392
+pca_gray,cachecol + luz esq.,0.1450980392156863
+pca_gray,cachecol + luz dir.,0.14901960784313725
+pca_color,neutra,0.905511811023622
+pca_color,sorriso,0.9254901960784314
+pca_color,zangado,0.8470588235294118
+pca_color,grito,0.7450980392156863
+pca_color,luz esq.,0.7137254901960784
+pca_color,luz dir.,0.7215686274509804
+pca_color,luz ambos,0.7098039215686275
+pca_color,óculos,0.37254901960784315
+pca_color,óculos + luz esq.,0.26666666666666666
+pca_color,óculos + luz dir.,0.2980392156862745
+pca_color,cachecol,0.16470588235294117
+pca_color,cachecol + luz esq.,0.14901960784313725
+pca_color,cachecol + luz dir.,0.1568627450980392
+hog_gray,neutra,0.9921259842519685
+hog_gray,sorriso,0.984313725490196
+hog_gray,zangado,0.9803921568627451
+hog_gray,grito,0.9411764705882353
+hog_gray,luz esq.,0.996078431372549
+hog_gray,luz dir.,0.9921568627450981
+hog_gray,luz ambos,0.9764705882352941
+hog_gray,óculos,0.5843137254901961
+hog_gray,óculos + luz esq.,0.5019607843137255
+hog_gray,óculos + luz dir.,0.4980392156862745
+hog_gray,cachecol,0.6
+hog_gray,cachecol + luz esq.,0.6235294117647059
+hog_gray,cachecol + luz dir.,0.5882352941176471
+hog_color,neutra,0.9921259842519685
+hog_color,sorriso,0.984313725490196
+hog_color,zangado,0.9803921568627451
+hog_color,grito,0.9411764705882353
+hog_color,luz esq.,0.996078431372549
+hog_color,luz dir.,0.9921568627450981
+hog_color,luz ambos,0.9686274509803922
+hog_color,óculos,0.5647058823529412
+hog_color,óculos + luz esq.,0.5098039215686274
+hog_color,óculos + luz dir.,0.49411764705882355
+hog_color,cachecol,0.6
+hog_color,cachecol + luz esq.,0.6078431372549019
+hog_color,cachecol + luz dir.,0.6
+resnet_gray,neutra,0.984251968503937
+resnet_gray,sorriso,0.9490196078431372
+resnet_gray,zangado,0.9764705882352941
+resnet_gray,grito,0.8
+resnet_gray,luz esq.,0.9882352941176471
+resnet_gray,luz dir.,0.9882352941176471
+resnet_gray,luz ambos,0.9450980392156862
+resnet_gray,óculos,0.06666666666666667
+resnet_gray,óculos + luz esq.,0.08235294117647059
+resnet_gray,óculos + luz dir.,0.08627450980392157
+resnet_gray,cachecol,0.13333333333333333
+resnet_gray,cachecol + luz esq.,0.12549019607843137
+resnet_gray,cachecol + luz dir.,0.12156862745098039
+resnet_color,neutra,0.9645669291338582
+resnet_color,sorriso,0.9098039215686274
+resnet_color,zangado,0.9568627450980393
+resnet_color,grito,0.7843137254901961
+resnet_color,luz esq.,0.984313725490196
+resnet_color,luz dir.,0.9686274509803922
+resnet_color,luz ambos,0.9019607843137255
+resnet_color,óculos,0.0392156862745098
+resnet_color,óculos + luz esq.,0.03529411764705882
+resnet_color,óculos + luz dir.,0.043137254901960784
+resnet_color,cachecol,0.22745098039215686
+resnet_color,cachecol + luz esq.,0.12156862745098039
+resnet_color,cachecol + luz dir.,0.14901960784313725
+tcvae_gray,neutra,0.8622047244094488
+tcvae_gray,sorriso,0.8549019607843137
+tcvae_gray,zangado,0.7764705882352941
+tcvae_gray,grito,0.6784313725490196
+tcvae_gray,luz esq.,0.4196078431372549
+tcvae_gray,luz dir.,0.4549019607843137
+tcvae_gray,luz ambos,0.4196078431372549
+tcvae_gray,óculos,0.29411764705882354
+tcvae_gray,óculos + luz esq.,0.19607843137254902
+tcvae_gray,óculos + luz dir.,0.21568627450980393
+tcvae_gray,cachecol,0.12549019607843137
+tcvae_gray,cachecol + luz esq.,0.09803921568627451
+tcvae_gray,cachecol + luz dir.,0.07450980392156863
+tcvae_color,neutra,0.8976377952755905
+tcvae_color,sorriso,0.9137254901960784
+tcvae_color,zangado,0.8470588235294118
+tcvae_color,grito,0.7254901960784313
+tcvae_color,luz esq.,0.5333333333333333
+tcvae_color,luz dir.,0.5725490196078431
+tcvae_color,luz ambos,0.5411764705882353
+tcvae_color,óculos,0.34509803921568627
+tcvae_color,óculos + luz esq.,0.2235294117647059
+tcvae_color,óculos + luz dir.,0.21568627450980393
+tcvae_color,cachecol,0.12549019607843137
+tcvae_color,cachecol + luz esq.,0.11372549019607843
+tcvae_color,cachecol + luz dir.,0.08235294117647059

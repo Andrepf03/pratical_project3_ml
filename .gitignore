@@ -1,0 +1,16 @@
+# Ambiente Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dados do professor (não vão para o GitHub; o Colab descarrega-os)
+data/
+
+# Matrizes e modelos pesados gerados pelo código (em qualquer subpasta)
+outputs/**/*.npy
+outputs/**/*.npz
+outputs/**/*.pt
+
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn>=1.3
+scikit-image
+opencv-python<5
+torch
+torchvision
+ipykernel
