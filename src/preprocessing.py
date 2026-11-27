@@ -36,6 +36,13 @@ def list_images(data_dir=DATA_DIR):
              and not p.name.startswith(EXCLUDED_PREFIXES)]
     return sorted(paths)
 
+def relink_files(index):
+    # O CSV pode ter caminhos de outra estrutura de pastas: procurar cada foto pelo nome
+    found = {p.name: p.relative_to(DATA_DIR).as_posix() for p in list_images()}
+    index = index.copy()
+    index["file"] = index["file"].map(lambda f: found[Path(f).name])
+    return index
+
 
 def build_index(paths):
     # Tabela com uma linha por imagem: ficheiro, condição e se está tapada
@@ -226,7 +233,7 @@ if __name__ == "__main__":
     boxes_csv = OUT_DIR / "face_boxes.csv"
     if boxes_csv.exists():
         print("Etapa 1 já feita: a ler outputs/face_boxes.csv")
-        index = pd.read_csv(boxes_csv)
+        index = relink_files(pd.read_csv(boxes_csv))
     else:
         index = run_step1()
     run_step2(index)
